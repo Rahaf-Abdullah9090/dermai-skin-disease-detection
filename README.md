@@ -1,2 +1,19 @@
-# dermai-skin-disease-detection
-DermAI — AI skin disease detection app with dermatologist consultations (graduation group project)
+# DermAI — Skin Disease Detection Using AI
+
+**Graduation Group Project — Jeddah International College · 2024–2025**
+
+A mobile application combining AI-based skin image analysis with access to dermatology care, designed to help patients — including in rural and underserved areas — get assessed and connected to specialists.
+
+## Features
+- AI-based skin image analysis
+- Dermatologist search, favorites, and remote consultations
+- Prescriptions, medication tracking, and reminders
+- Personalized skincare advice
+- Secure payments and escrow
+- Patient, doctor, and admin roles with authentication
+
+## Tools
+Flutter · Firebase · Google Colab · Figma · Stripe / PayPal
+
+---
+Group project. By [Rahaf Bajabaa](https://github.com/Rahaf-Abdullah9090) and team.
