@@ -2,7 +2,9 @@
 
 **Graduation Group Project — Jeddah International College · 2024–2025**
 
-A mobile application combining AI-based skin image analysis with access to dermatology care, designed to help patients — including in rural and underserved areas — get assessed and connected to specialists.
+A mobile application combining AI-based skin image analysis with access to dermatology care, designed to help patients – including in rural and underserved areas – get assessed and connected to specialists.
+
+![DermAI app interface](images/dermai-app.jpg)
 
 ## Features
 - AI-based skin image analysis
